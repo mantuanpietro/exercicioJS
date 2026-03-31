@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Transporte de Colaboradores</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="icon" href="https://cdn-icons-png.freepik.com/512/6989/6989510.png">
+</head>
+
+<body>
+
+  <div class="container">
+    <a href="/index.html"><img src="https://cdn-icons-png.flaticon.com/512/5935/5935366.png" width="50px"></a>
+
+    <h1>TRANSPORTE DE COLABORADORES</h1>
+
+    <!-- Nome -->
+    <input id="nome" type="text" placeholder="INSIRA SEU NOME..." />
+
+    <div class="conteudo">
+
+      <!-- Lado esquerdo -->
+      <div class="inputs">
+        <label>01 - Quantidade de Funcionários</label>
+        <input id="qtd" type="number" placeholder="Ex: 50" />
+
+        <label>02 - Dias úteis</label>
+        <input id="dias" type="number" placeholder="Ex: 22" />
+      </div>
+
+      <!-- Lado direito -->
+      <div class="resultados">
+        <h3>Resultados</h3>
+
+        <label>Valor por pessoa</label>
+        <input id="valorPessoa" type="text" readonly />
+
+        <label>Custo diário</label>
+        <input id="custoDia" type="text" readonly />
+
+        <label>Custo mensal</label>
+        <input id="custoMes" type="text" readonly />
+      </div>
+
+    </div>
+
+    <!-- Total -->
+    <div class="total">
+      <button onclick="calcular()">CALCULAR</button>
+    </div>
+
+  </div>
+
+  <!-- Histórico -->
+  <div class="historico">
+    <h2>Histórico</h2>
+    <div class="lista" id="historico"></div>
+    <button onclick="limparHistorico()">Limpar</button>
+  </div>
+
+  <script src="script3.js"></script>
+
+</body>
+
+</html>

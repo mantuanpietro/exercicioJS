@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Aumento de Salário</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9631/9631294.png">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <a href="/index.html">
+      <img src="https://cdn-icons-png.flaticon.com/512/5935/5935366.png" width="50px">
+    </a>
+
+    <h1>AUMENTO DE SALÁRIO</h1>
+
+    <!-- Nome -->
+    <input id="nome" type="text" placeholder="INSIRA SEU NOME..." />
+
+    <!-- Conteúdo principal -->
+    <div class="conteudo">
+
+      <!-- Lado esquerdo -->
+      <div class="inputs">
+        <label>01 - Salário</label>
+        <input placeholder="R$" id="h1" type="number" />
+      </div>
+
+      <!-- Lado direito -->
+      <div class="resultados">
+        <h3>Resultados</h3>
+
+        <label>Percentual</label>
+        <input id="r1" type="text" readonly />
+
+        <label>Aumento</label>
+        <input id="r2" type="text" readonly />
+
+        <label>Novo Salário</label>
+        <input id="r3" type="text" readonly />
+      </div>
+
+    </div>
+
+    <!-- Total -->
+    <div class="total">
+      <div>
+        <label>Aumento</label>
+        <input id="totalHoras" type="text" readonly />
+      </div>
+
+      <span>TOTAL</span>
+
+      <div>
+        <label>Salário Final</label>
+        <input id="salario" type="text" readonly />
+      </div>
+    </div>
+
+  </div>
+  <!-- Script -->
+  <script src="script2.js"></script>
+
+</body>
+
+</html>

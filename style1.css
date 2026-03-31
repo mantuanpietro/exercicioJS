@@ -1,0 +1,181 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fundo */
+body {
+  background: #0b0b0b;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Container principal (AGORA MAIOR) */
+.container {
+  width: 800px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  padding: 30px;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 18px 0;
+  border-radius: 12px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+}
+
+/* Placeholder */
+input::placeholder {
+  color: #aaa;
+}
+
+/* Conteúdo principal */
+.conteudo {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  position: relative;
+}
+
+/* Linha vertical no meio */
+.conteudo::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: #fff;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Colunas */
+.inputs, .resultados {
+  flex: 1;
+}
+
+/* Labels */
+label {
+  font-size: 15px;
+}
+
+/* Título resultados */
+.resultados h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Total */
+.total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 30px;
+  border-top: 2px solid #fff;
+  padding-top: 20px;
+}
+
+.total div {
+  width: 40%;
+}
+
+.total span {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* HISTÓRICO (MAIOR) */
+.historico {
+  width: 800px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  padding: 25px;
+  margin-top: 25px;
+}
+
+/* Título */
+.historico h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+/* Lista com scroll */
+.lista {
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Itens */
+.lista p {
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+/* Scroll bonito */
+.lista::-webkit-scrollbar {
+  width: 8px;
+}
+
+.lista::-webkit-scrollbar-thumb {
+  background: #fff;
+  border-radius: 10px;
+}
+
+.historico button{
+  width: 60px;
+  border-radius: 5px;
+  color: #000;
+  background-color: #fff;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+/* 🔥 RESPONSIVIDADE (se abrir em tela menor) */
+@media (max-width: 850px) {
+  .container,
+  .historico {
+    width: 95%;
+  }
+
+  .conteudo {
+    flex-direction: column;
+  }
+
+  .conteudo::after {
+    display: none;
+  }
+
+  .total {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .total div {
+    width: 100%;
+  }
+}

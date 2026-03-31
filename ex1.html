@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Banco de Horas</title>
+  <link rel="stylesheet" href="style1.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/5116/5116781.png">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <a href="/index.html"><img src="https://cdn-icons-png.flaticon.com/512/5935/5935366.png" width="50px"></a>
+    <h1>BANCO DE HORAS</h1>
+  
+
+    <!-- Nome -->
+    <input id="nome" type="text" placeholder="INSIRA SEU NOME..." />
+
+    <!-- Conteúdo principal -->
+    <div class="conteudo">
+
+      <!-- Lado esquerdo -->
+      <div class="inputs">
+        <label>01 - Salário Bruto</label>
+        <input placeholder="R$" id="h1" type="number" />
+
+        <label>02 - Horas Extras (Dias uteis) </label>
+        <input placeholder="h" id="h2" type="number" />
+
+        <label>03 - Horas Extras (Fim de semana)</label>
+        <input placeholder="h" id="h3" type="number" />
+      </div>
+
+      <!-- Lado direito -->
+      <div class="resultados">
+        <h3>Resultados</h3>
+
+        <label>01</label>
+        <input id="r1" type="text" readonly />
+
+        <label>02</label>
+        <input id="r2" type="text" readonly />
+
+        <label>03</label>
+        <input id="r3" type="text" readonly />
+      </div>
+
+    </div>
+
+    <!-- Total -->
+    <div class="total">
+      <div>
+        <label>Horas</label>
+        <input id="totalHoras" type="text" readonly />
+      </div>
+
+      <span>TOTAL</span>
+
+      <div>
+        <label>Salário</label>
+        <input id="salario" type="text" readonly />
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Histórico -->
+  <div class="historico">
+    <h2>Histórico</h2>
+    <div class="lista" id="historico"></div>
+    <button>Limpar</button>
+  </div>
+
+  <!-- Script -->
+  <script src="script1.js"></script>
+
+</body>
+
+</html>
